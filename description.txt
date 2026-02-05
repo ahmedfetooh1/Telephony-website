@@ -1,0 +1,11 @@
+Telefoni: A Fully Responsive Smartphone Landing Page
+
+Responsive Design: Developed a mobile-first layout compatible with all devices using CSS Flexbox, Grid, and Media Queries.
+
+Interactivity: Built a dynamic navigation system and a functional burger menu using JavaScript (DOM Manipulation).
+
+UI/UX & Layout: Implemented a modern, RTL-supported interface with advanced CSS3 styling and hover animations.
+
+Code Quality: Utilized semantic HTML5 to ensure accessibility and organized structure.
+
+Tech Stack: HTML5, CSS3, JavaScript.
